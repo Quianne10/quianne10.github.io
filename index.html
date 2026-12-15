@@ -1,11 +1,156 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quianne Quirino - Recherche d'alternace Soc Analyst</title>
+    <title>Quianne Quirino - Recherche d'alternance SOC Analyst</title>
+    <meta name="description" content="Portfolio de Quianne Quirino, étudiante en cybersécurité à Guardia (Lyon), en recherche de stage puis d'alternance SOC Analyst.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
 <body>
-    
+
+    <aside class="sidebar">
+        <a href="#apropos" class="nom">Quianne<br>Quirino</a>
+        <p class="poste">Alternance SOC Analyst</p>
+        <nav>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#experience">Expérience</a>
+            <a href="#formation">Formation</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </aside>
+
+    <main>
+
+        <section id="apropos">
+            <h1>Qui suis-je ?</h1>
+            <p>Je suis Quianne, 20 ans, étudiante en 2e année de Bachelor à Guardia Cybersecurity School (Lyon). Je recherche un stage à partir de juin 2027, suivi d'une alternance dès septembre 2027 (rythme : 2 semaines en entreprise / 1 semaine en cours).</p>
+            <p>Curieuse et rigoureuse, j'ai aussi l'habitude du contact client grâce à mon expérience en réception hôtelière. J'ai à cœur de mettre mes compétences au service d'une équipe et de progresser sur le terrain.</p>
+            <a href="CV_QUIANNE_QUIRINO.pdf" class="btn" download>Télécharger mon CV</a>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <div class="colonnes">
+                <div>
+                    <h3>Techniques</h3>
+                    <ul class="tags">
+                        <li>SIEM / Elastic Stack</li>
+                        <li>Elasticsearch, Kibana, Filebeat</li>
+                        <li>Python</li>
+                        <li>Gestion de crise cyber</li>
+                        <li>Centreon, NRPE, SNMP</li>
+                        <li>Ansible</li>
+                        <li>Pentest web (OWASP)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Soft skills</h3>
+                    <ul>
+                        <li>Sens du devoir</li>
+                        <li>À l'écoute</li>
+                        <li>Curieuse</li>
+                    </ul>
+                    <h3>Langues</h3>
+                    <ul>
+                        <li>Anglais C1 (bilingue)</li>
+                        <li>Français C1 (bilingue)</li>
+                        <li>Philippin (langue maternelle)</li>
+                        <li>Chinois A2 (débutante)</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="rootme"><strong>2.15k+ points</strong> sur Root-Me Pro, objectif 30k d'ici mai 2027.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Expérience</h2>
+            <div class="item">
+                <div class="item-tete">
+                    <h3>Réceptionniste, Hôtel Ibis Lyon Saint-Exupéry</h3>
+                    <span class="date">Mai 2026 - en cours</span>
+                </div>
+                <ul>
+                    <li>Respect des procédures de sécurité et de confidentialité des données clients (identité, paiement)</li>
+                    <li>Traitement des demandes par téléphone, mail et plateformes de réservation</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-tete">
+                    <h3>Mois de la cyber, Guardia Lyon</h3>
+                    <span class="date">Octobre 2026</span>
+                </div>
+                <p>Co-organisation de l'événement et gestion du compte Instagram @guardialyon.cybermonth.</p>
+            </div>
+        </section>
+
+        <section id="formation">
+            <h2>Formation</h2>
+            <div class="item">
+                <div class="item-tete">
+                    <h3>Bachelor Administrateur d'infrastructures sécurisées, option Cybersécurité</h3>
+                    <span class="date">2025 - 2028</span>
+                </div>
+                <p>Guardia Cybersecurity School, Lyon. Déléguée de classe.</p>
+            </div>
+            <div class="item">
+                <div class="item-tete">
+                    <h3>Baccalauréat NSI - Mathématiques, mention Bien</h3>
+                    <span class="date">2023 - 2025</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h2>Projets</h2>
+            <p class="intro">Pédagogie par projet à Guardia : 12 projets par an.</p>
+            <div class="item">
+                <h3>Sécurité ISR</h3>
+                <p>Virtualisation, sécurisation et monitoring de réseaux. En binôme, j'ai monté la partie Linux d'une supervision Centreon (Central, collecteur, sonde NRPE personnalisée, ajout d'hôtes depuis un CSV) et un playbook Ansible qui rend un Linux vierge supervisé.</p>
+            </div>
+            <div class="item">
+                <h3>Mini-SOC dans un lab virtuel</h3>
+                <p>Elastic Stack alimenté par des attaques lancées depuis Kali. Le dashboard Kibana et la règle qui détecte un brute force SSH fonctionnent ; la partie SOAR en Python est encore en chantier.</p>
+            </div>
+            <div class="item">
+                <h3>Pentest</h3>
+                <p>Exploitation de failles du Top Ten OWASP et mise en place de correctifs dans le code.</p>
+            </div>
+            <div class="item">
+                <h3>Gestion de crise</h3>
+                <p>Simulations de cellule de crise évolutives dans le temps : prise de décisions selon les informations pour contrôler la menace, puis remise en activité progressive.</p>
+            </div>
+            <div class="item">
+                <h3>Reverse Engineering</h3>
+                <p>Démontage d'objets IoT pour comprendre leur fonctionnement, puis découverte de failles et exécution d'attaques.</p>
+            </div>
+            <div class="item">
+                <h3>OSINT</h3>
+                <p>Simulation de recherches d'informations sur des entreprises, du point de vue d'un attaquant.</p>
+            </div>
+            <div class="item">
+                <h3>DevSecOps, CI/CD</h3>
+                <p>Développement de site : routes API, code interactif, intégration et déploiement continus.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Un stage ou une alternance en SOC à me proposer ? Écris-moi.</p>
+            <ul class="liens">
+                <li><a href="mailto:quiannequirino@icloud.com">quiannequirino@icloud.com</a></li>
+                <li><a href="https://www.linkedin.com/in/TON-PROFIL">LinkedIn</a></li>
+                <li><a href="https://github.com/TON-PSEUDO">GitHub</a></li>
+            </ul>
+            <p class="pied">© 2026 Quianne Quirino, Lyon</p>
+        </section>
+
+    </main>
+
 </body>
 </html>

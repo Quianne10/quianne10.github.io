@@ -1,0 +1,162 @@
+/* ---------- Couleurs ---------- */
+:root {
+    --bleu-pastel: #D0E0FF;
+    --bleu-clair: #EEF4FF;
+    --rose-pastel: #FBE3EC;
+    --bleu-nuit: #1F2A44;   /* texte principal */
+    --bleu-titre: #2F4B8A;  /* titres, boutons */
+    --gris: #4A5470;        /* texte secondaire */
+    --trait: #DCE6F7;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    display: flex;
+    min-height: 100vh;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--bleu-nuit);
+    background: #FFFFFF;
+}
+
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; color: var(--bleu-titre); }
+h1 { font-size: 48px; line-height: 1.1; margin: 0 0 24px; }
+h2 { font-size: 34px; margin: 0 0 24px; }
+h3 { font-size: 19px; margin: 0 0 6px; color: var(--bleu-nuit); }
+p { margin: 0 0 14px; }
+a { color: var(--bleu-titre); }
+
+/* ---------- Colonne de gauche ---------- */
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 280px;
+    flex-shrink: 0;
+    padding: 48px 36px;
+    background: var(--bleu-pastel);
+    display: flex;
+    flex-direction: column;
+}
+
+.nom {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--bleu-nuit);
+    text-decoration: none;
+}
+
+.poste {
+    margin: 12px 0 48px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gris);
+}
+
+nav { display: flex; flex-direction: column; gap: 4px; }
+
+nav a {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 19px;
+    color: var(--bleu-nuit);
+    text-decoration: none;
+    padding: 6px 0 6px 14px;
+    border-left: 3px solid transparent;
+}
+
+nav a:hover { border-left-color: var(--bleu-titre); font-weight: 700; }
+
+/* ---------- Contenu ---------- */
+main {
+    flex: 1;
+    max-width: 860px;
+    padding: 64px 64px 48px;
+}
+
+section {
+    padding: 0 0 56px;
+    margin-bottom: 56px;
+    border-bottom: 1px solid var(--trait);
+    scroll-margin-top: 32px;
+}
+
+section:last-child { border-bottom: none; }
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 14px 24px;
+    border-radius: 10px;
+    background: var(--bleu-titre);
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn:hover { background: var(--bleu-nuit); }
+
+/* Compétences */
+.colonnes { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
+.colonnes h3 { margin-top: 0; }
+.colonnes ul + h3 { margin-top: 24px; }
+
+ul { margin: 0; padding-left: 20px; }
+
+.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li {
+    background: var(--bleu-clair);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.rootme {
+    margin-top: 28px;
+    padding: 16px 20px;
+    background: var(--rose-pastel);
+    border-radius: 10px;
+}
+
+/* Expérience, formation, projets */
+.item { margin-bottom: 28px; }
+.item p, .item ul { color: var(--gris); }
+.item-tete { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 24px; flex-wrap: wrap; }
+.date { font-size: 14px; font-style: italic; font-weight: 600; color: var(--gris); white-space: nowrap; }
+.intro { color: var(--gris); margin-bottom: 28px; }
+
+/* Contact */
+.liens { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 40px; }
+.liens a {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 2px solid var(--bleu-titre);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.liens a:hover { background: var(--bleu-clair); }
+.pied { font-size: 13px; color: var(--gris); }
+
+/* ---------- Téléphone ---------- */
+@media (max-width: 800px) {
+    body { flex-direction: column; }
+    .sidebar { position: static; height: auto; width: 100%; padding: 32px 24px; }
+    .nom { font-size: 34px; }
+    .poste { margin-bottom: 20px; }
+    nav { flex-direction: row; flex-wrap: wrap; gap: 4px 16px; }
+    nav a { padding: 6px 0; border-left: none; font-size: 17px; }
+    main { padding: 40px 24px; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 28px; }
+    .colonnes { grid-template-columns: 1fr; gap: 24px; }
+}
