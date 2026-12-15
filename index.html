@@ -24,7 +24,6 @@
             <a href="#contact">Contact</a>
         </nav>
     </aside>
-
     <main>
 
         <section id="apropos">
@@ -65,7 +64,7 @@
                     </ul>
                 </div>
             </div>
-            <p class="rootme"><strong>2.15k+ points</strong> sur Root-Me Pro, objectif 30k d'ici mai 2027.</p>
+            <p class="rootme"><strong> 15k+ points</strong> sur Root-Me Pro, objectif 30k d'ici mai 2027.</p>
         </section>
 
         <section id="experience">
@@ -107,14 +106,11 @@
             </div>
         </section>
 
-        <section id="projets">
-           
-
         <section id="contact">
             <h2>Contact</h2>
-            <p>Un stage ou une alternance en SOC à me proposer ? Écris-moi.</p>
+            <p>Un stage ou une alternance en SOC à me proposer ? Écrivez-moi.</p>
             <ul class="liens">
-                <li><a href="mailto:quiannequirino@icloud.com">qquirino@guardiaschool.fr</a></li>
+                <li><a href="mailto:qquirino@guardiaschool.fr">qquirino@guardiaschool.fr</a></li>
                 <li><a href="https://www.linkedin.com/in/TON-PROFIL">LinkedIn</a></li>
     
             </ul>
@@ -122,6 +118,32 @@
         </section>
 
     </main>
+
+    <script>
+        // Met en valeur, dans le menu, la section visible à l'écran
+        const liens = document.querySelectorAll("nav a");
+        const sections = document.querySelectorAll("main section");
+
+        function sectionActive() {
+            let actuelle = sections[0].id;
+            sections.forEach(function (section) {
+                // une section devient "active" quand son haut passe au tiers de l'écran
+                if (section.getBoundingClientRect().top <= window.innerHeight / 3) {
+                    actuelle = section.id;
+                }
+            });
+            // tout en bas de la page : on active la dernière section (Contact)
+            if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) {
+                actuelle = sections[sections.length - 1].id;
+            }
+            liens.forEach(function (lien) {
+                lien.classList.toggle("active", lien.getAttribute("href") === "#" + actuelle);
+            });
+        }
+
+        window.addEventListener("scroll", sectionActive);
+        sectionActive();
+    </script>
 
 </body>
 </html>

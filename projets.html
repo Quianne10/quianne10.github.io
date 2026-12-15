@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quianne Quirino - Recherche d'alternance SOC Analyst</title>
-    <meta name="description" content="Portfolio de Quianne Quirino, étudiante en cybersécurité à Guardia (Lyon), en recherche de stage puis d'alternance SOC Analyst.">
+    <title>Projets - Quianne Quirino</title>
+    <meta name="description" content="Projets en cybersécurité de Quianne Quirino, étudiante à Guardia Cybersecurity School (Lyon).">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,59 +13,170 @@
 <body>
 
     <aside class="sidebar">
-        <a href="#apropos" class="nom">Quianne<br>Quirino</a>
+        <a href="index.html" class="nom">Quianne<br>Quirino</a>
         <p class="poste">Alternance SOC Analyst</p>
         <nav>
-            <a href="#apropos">À propos</a>
-            <a href="#competences">Compétences</a>
-            <a href="#experience">Expérience</a>
-            <a href="#formation">Formation</a>
-            <a href="projets.html">Projets</a>
-            <a href="#contact">Contact</a>
+            <a href="index.html#apropos">À propos</a>
+            <a href="index.html#competences">Compétences</a>
+            <a href="index.html#experience">Expérience</a>
+            <a href="index.html#formation">Formation</a>
+            <a href="projets.html" class="active">Projets</a>
+            <div class="sous-menu">
+                <a href="#supervision">Supervision ISR</a>
+                <a href="#pentest">Pentest</a>
+                <a href="#crise">Gestion de crise</a>
+                <a href="#minisoc">Soc-Lab</a>
+            </div>
+            <a href="index.html#contact">Contact</a>
         </nav>
     </aside>
 
-   <main>
-<h1>Projets</h1>
-<p class="lead">Ce que j’ai réalisé en stage et dans le cadre de mes études.</p>
+    <main>
+        <h1>Projets</h1>
+        <p class="lead">Ce que j'ai réalisé dans le cadre de mes études.</p>
 
-<section class="row first">
-<h2>Stage, Institut Florimont</h2>
-<div>
-<div class="entry"><h3>Migration de la supervision vers Zabbix et Grafana</h3>
-<p class="meta">Zabbix · Grafana · Centreon · Telegram</p>
-<p>Projet principal du stage, avec une mise en production fixée au 1er juillet et un alerting granulaire avant le 1er août. Résultat : 10 dashboards, des templates natifs et personnalisés, une liste de criticité des serveurs et des alertes adaptées (pop-up, sons, messages Telegram).</p></div>
-<div class="entry"><h3>Cycle automatisé de scans et de détection</h3>
-<p class="meta">Wazuh · OSINT · scan de vulnérabilités · hardening · honeypot</p>
-<p>Quinze outils open source répartis sur deux machines, organisés en monitoring continu, scan OSINT hebdomadaire, scans de vulnérabilités mensuels et bilan trimestriel pour mesurer les progrès.</p></div>
-<div class="entry"><h3>Programme de sensibilisation au phishing</h3>
-<p class="meta">Riot · campagnes ciblées · formation</p>
-<p>Évaluation de l’outil, réunions avec le fournisseur, déploiement local puis en production, création des cours, campagnes globales et ciblées (RH, comptabilité, direction), stratégie annuelle et formation de l’équipe IT.</p></div>
-<div class="entry"><h3>Lab de pré-production et remise à niveau</h3>
-<p class="meta">VMware ESX · pare-feu · routeurs · Splunk · phpIPAM · Microsoft Purview</p>
-<p>Montage et câblage d’un environnement de test qui réplique l’infrastructure, remise en service de Splunk, déploiement de phpIPAM et reprise de la configuration DLP de Microsoft Purview.</p></div>
-</div>
-</section>
+        <section class="row">
+            <h2>Projets de cours</h2>
+            <p><a href="outils.html">Voir le détail de tous les outils</a></p>
 
-<section class="row">
-<h2>Projets de cours</h2>
-<p><br><a href="outils.html">Voir le détail de tous les outils</a></p>
-<div>
-<div class="entry todo"><h3>Projet de supervision ISR</h3>
-<p class="meta">Outils : à compléter</p>
-<p>Décris le contexte, ce que tu as fait et le résultat.</p>
-<p><a href="#">Voir le dépôt GitHub</a></p></div>
-<div class="entry todo"><h3>Projet de pentest</h3>
-<p class="meta">Outils : à compléter</p>
-<p>Décris le périmètre, la méthode et les enseignements.</p>
-<p><a href="#">Voir le dépôt GitHub</a></p></div>
-<div class="entry todo"><h3>Exercice de gestion de crise</h3>
-<p class="meta">Outils : à compléter</p>
-<p>Décris le scénario, ton rôle et les décisions prises.</p>
-<p><a href="#">Voir le dépôt GitHub</a></p></div>
+          <div class="entry" id="supervision">
+        <h3>Projet de supervision ISR</h3>
+        <p class="meta">Outils : Centreon, AlmaLinux, OPNsense, Active Directory, SNMP, NRPE, Ansible</p>
+
+        <p><strong>Contexte :</strong> en binôme, mettre en place une maquette de supervision complète
+        d'un petit système d'information : un pare-feu OPNsense, un serveur Windows avec Active Directory
+        et un serveur Linux, tous supervisés depuis Centreon.</p>
+
+        <p><strong>Mon rôle :</strong> je me suis chargée de toute la partie Linux, pendant que mon binôme
+        gérait la partie Windows et Active Directory.</p>
+        <ul>
+            <li>Installation et configuration de Centreon (serveur Central + collecteur)</li>
+            <li>Mise en supervision d'une machine AlmaLinux via NRPE et SNMP</li>
+            <li>Écriture d'un script qui ajoute automatiquement des hôtes dans Centreon à partir d'un fichier CSV</li>
+            <li>Mise en place d'une sonde NRPE personnalisée</li>
+             <li>Connexion de Centreon à l'Active Directory et gestion des droits par groupes (ACL) :
+        un groupe administrateurs avec un accès complet, un groupe utilisateurs avec un accès limité</li>
+            
+        </ul>
+
+        <p><strong>Dans le projet :</strong> une sonde NRPE personnalisée, la connexion de Centreon à
+        l'Active Directory (un groupe administrateurs, un groupe utilisateurs) /p>
+
+            <p><strong>Ce que j'en retiens :</strong> l'importance d'écrire des scripts lisibles par
+    quelqu'un d'autre, en donnant des noms clairs aux fonctions, pour qu'ils soient faciles à
+    comprendre, à reprendre et à corriger à plusieurs. J'ai aussi appris à faire des snapshots
+    de mes machines virtuelles avant chaque modification importante, pour pouvoir revenir en
+    arrière rapidement en cas d'erreur.</p>
+        </div>
+
+            <div class="entry" id="pentest">
+            <h3>Pentest web : challenges du module Sécurité Web</h3>
+            <p class="meta">Outils : Burp Suite, navigateur, plateforme CTF (CTFd) · Octobre 2026</p>
+
+            <p><strong>Contexte :</strong> module de sécurité des applications web basé sur le Top Ten OWASP.
+            Chaque faille vue en cours était mise en pratique sur des applications vulnérables, avec un flag
+            à récupérer pour prouver l'exploitation.</p>
+
+            <p><strong>Résultat :</strong> 46 challenges résolus, dont tous les challenges obligatoires
+            et 5 challenges bonus, pour 4 775 points.</p>
+
+            <p><strong>Failles exploitées :</strong></p>
+            <ul>
+                <li>Contournement d'authentification et Broken Access Control (IDOR)</li>
+                <li>Injections : SQL, commandes, XSS, templates (SSTI) et prompt injection</li>
+                <li>Security misconfigurations et information disclosure (version d'Apache, vulnérabilité critique, e-mail du développeur…)</li>
+                <li>Cryptographic failures, insecure design (race conditions)</li>
+                <li>Upload de fichiers, path traversal et SSRF</li>
+                <li>Bonus : prototype pollution</li>
+            </ul>
+
+            <p><strong>Enquête « E-mail suspect » :</strong> analyse d'un e-mail malveillant en 9 étapes,
+            jusqu'à retrouver un groupe Telegram, des identifiants volés par un info-stealer et une seconde victime.</p>
+
+              <p><strong>Ce que j'en retiens :</strong> l'importance d'être rigoureuse dans l'identification
+    des failles. Tester chaque point d'entrée méthodiquement et vérifier chaque piste avant de
+    conclure, c'est ce qui permet de trouver la vraie vulnérabilité plutôt que de passer à côté.</p>
+            </div>
+
+           <div class="entry" id="crise">
+    <h3>Exercice de gestion de crise cyber</h3>
+    <p class="meta">Guardia · Novembre 2026 · Équipe de 4 personnes</p>
+
+    <p><strong>Contexte :</strong> mise en situation d'une cellule de crise face à une cyberattaque,
+    avec un scénario qui évoluait au fil de l'exercice : de nouvelles informations arrivaient
+    à chaque étape et demandaient de nouvelles décisions.</p>
+
+    <p><strong>Ce que nous avons fait :</strong></p>
+    <ul>
+        <li><strong>Anticipation et diagnostic :</strong> cartographie des risques critiques
+        et identification des signaux faibles</li>
+        <li><strong>Gestion de la crise :</strong> analyse de la situation, prise de décisions
+        pour contrôler la menace, puis remise en activité progressive</li>
+        <li><strong>Retour d'expérience :</strong> animation d'un RETEX pour améliorer
+        les processus après la crise</li>
+        <li>Rédaction du dossier de la cellule de crise, en deux versions (V1 puis V2)</li>
+    </ul>
+
+     <p><strong>Ce que j'en retiens :</strong> en gestion de crise, on n'a jamais toutes les
+    informations. J'ai appris à accepter cette incertitude et à prendre des décisions avec ce que
+    l'on sait sur le moment, quitte à les ajuster quand de nouveaux éléments arrivent.</p>
 </div>
-</section>
-</main>
+
+<div class="entry" id="minisoc">
+    <h3>Mini-SOC dans un lab virtuel</h3>
+    <p class="meta">Outils : Elastic Stack (Elasticsearch, Kibana), Kali Linux, Python · Projet personnel, 2026</p>
+
+    <p><strong>Contexte :</strong> projet technique réalisé à la place d'un stage de 1re année.
+    L'objectif : monter un petit SOC dans un lab virtuel, simuler des attaques et les détecter.</p>
+
+    <p><strong>Ce que j'ai fait :</strong></p>
+    <ul>
+        <li>Mise en place d'un SIEM avec Elastic Stack pour collecter et centraliser les logs du lab</li>
+        <li>Lancement d'attaques depuis une machine Kali Linux, dont un brute force SSH</li>
+        <li>Création d'une règle de détection qui déclenche une alerte en cas de brute force SSH</li>
+        <li>Construction d'un dashboard Kibana pour visualiser les événements</li>
+        <li>Début d'automatisation de la réponse (SOAR) avec un script Python</li>
+    </ul>
+
+    <p><strong>Résultat :</strong> la collecte, le dashboard et l'alerte de brute force SSH
+    fonctionnent. La partie SOAR est encore en cours : le script Python ne détecte pas encore
+    les événements.</p>
+
+     <p><strong>Ce que j'en retiens :</strong> l'importance de bien vérifier la configuration
+    réseau de ses machines, et l'intérêt d'un système de surveillance pour une entreprise :
+    il permet de voir ce qui se passe sur le réseau et de repérer rapidement une attaque.</p>
+</div>
+        </section>
+
+        <footer>
+            <p class="pied">© 2026 Quianne Quirino, Lyon</p>
+        </footer>
+    </main>
+
+    <script>
+        // Met en valeur, dans le sous-menu, le projet visible à l'écran
+        const liens = document.querySelectorAll('.sous-menu a');
+        const projets = document.querySelectorAll('main .entry[id]');
+
+        function projetActif() {
+            let actuel = projets[0].id;
+            projets.forEach(function (projet) {
+                if (projet.getBoundingClientRect().top <= window.innerHeight / 3) {
+                    actuel = projet.id;
+                }
+            });
+            // tout en bas de la page : on active le dernier projet
+            if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) {
+                actuel = projets[projets.length - 1].id;
+            }
+            liens.forEach(function (lien) {
+                lien.classList.toggle('active', lien.getAttribute('href') === '#' + actuel);
+            });
+        }
+
+        window.addEventListener('scroll', projetActif);
+        projetActif();
+    </script>
 
 </body>
 </html>
