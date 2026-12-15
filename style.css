@@ -25,8 +25,7 @@ body {
     background: #FFFFFF;
 }
 
-h1 { font-family: "Playfair Display", Georgia, serif; color: var(--bleu-nuit); }
-h2, h3 { font-family: "Playfair Display", Georgia, serif; color: var(--bleu-pastel); }
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; color: var(--bleu-titre); }
 h1 { font-size: 48px; line-height: 1.1; margin: 0 0 24px; }
 h2 { font-size: 34px; margin: 0 0 24px; }
 h3 { font-size: 19px; margin: 0 0 6px; color: var(--bleu-nuit); }
@@ -98,7 +97,7 @@ section:last-child { border-bottom: none; }
     margin-top: 12px;
     padding: 14px 24px;
     border-radius: 10px;
-    background: var(--bleu-pastel);
+    background: var(--bleu-titre);
     color: #FFFFFF;
     font-weight: 600;
     text-decoration: none;
@@ -140,7 +139,7 @@ ul { margin: 0; padding-left: 20px; }
 .liens a {
     display: inline-block;
     padding: 10px 18px;
-    border: 2px solid var(--bleu-pastel);
+    border: 2px solid var(--bleu-titre);
     border-radius: 10px;
     text-decoration: none;
     font-weight: 500;
